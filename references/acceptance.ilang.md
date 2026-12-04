@@ -129,5 +129,5 @@
   [ARTIFACT] capability-matrix: CAPABILITY_RECORD rows for C01 to C24; missing values never filled in as success.
   [ARTIFACT] evidence: raw scans and the related HTTP, DNS, MCP and browser evidence bound to one release, kept private.
   [ARTIFACT] rollback and checkpoint: backup location, recovery steps, current stage, background process state and next step.
-  [MUST] Keep the human summary short and the detail traceable. File names carry version and date. Handoffs to other agents are I-Lang and state the real authorization scope.
+  [MUST] Keep the human summary short and the detail traceable. File names carry version and date. Handoffs to other agents are iLang and state the real authorization scope.
 ::ILANG::COMPLETE::

@@ -59,8 +59,8 @@ metadata:
   [MUST] Markdown negotiation returns a real Markdown representation of the same page. Changing only the Content-Type header is not negotiation.
   [MUST] Keep existing content policy: robots rules, private paths, indexing decisions and Content-Signal preferences are the owner's. Ask for them when they are not written down; never choose them.
   [MUST] Never add payment middleware, wallets, prices or checkout protocols to raise the score; commerce work is the owner's decision.
-  [MUST] Add no attribution, watermark, generated-by line, link or brand name of this skill to any file on the target site. I-Lang headers and front matter written there carry the site's own name and description.
-  [MUST] Write agent-facing instruction blocks on the target site in I-Lang by default; use plain Markdown when the owner prefers. I-Lang never replaces required front matter or JSON fields.
+  [MUST] Add no attribution, watermark, generated-by line, link or brand name of this skill to any file on the target site. iLang headers and front matter written there carry the site's own name and description.
+  [MUST] Write agent-facing instruction blocks on the target site in iLang by default; use plain Markdown when the owner prefers. iLang never replaces required front matter or JSON fields.
   [MUST] Keep secrets in the runtime environment only; never in site files, reports, evidence or logs.
   [MUST] Back up changed files and configuration and write the rollback steps before any deployment.
   [MUST] Promise no AI citations, rankings or traffic. The score is a technical scanner result for one URL, profile and time.

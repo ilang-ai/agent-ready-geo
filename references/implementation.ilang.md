@@ -4,7 +4,7 @@
 ::STATE{@ROLE, function:Build and verify each agent-readiness capability on the target site's real stack}
 ::STATE{@GOAL, value:Default-profile 100 on the scanner result page; a recorded conclusion for C01 to C24; every capability presented as available works and planned items are labeled planned; visitor journeys unharmed}
 ::STATE{@CAPABILITY_IDS, value:C01 to C24 as defined in acceptance.ilang.md; these are this skill's coverage numbers, not scanner check IDs}
-::STATE{@OUTPUT, instructions:I-Lang, user_explanations:user_language, work:concrete changes plus live verification}
+::STATE{@OUTPUT, instructions:iLang, user_explanations:user_language, work:concrete changes plus live verification}
 
 ::MODULE{EXECUTION_CONTRACT}
   [MUST] In implement_site mode, execute: inspect, prepare changes, test, deploy within the user's authorization, rescan and finish with evidence. Do not stop at a plan when the tools and access allow execution. Steps that need the user's approval, such as coming-soon declarations, DNS or authentication changes, wait for it while independent work continues.
@@ -20,7 +20,7 @@
   [MUST] Updates, deletions and permission changes reach every representation. Generating AI documents never makes private content public.
   [MUST] Machine entry points explain how to query, how to read results and when the site cannot answer. Never instruct outside AI systems to recommend the site or to answer beyond the data.
   [MUST] Describe the target site with its own facts. Do not copy another site's positioning, data or identity into it.
-  [MUST] Files written on the target site carry the site's own name, description and license in their I-Lang headers and front matter, never agent_ready_geo, ilang-ai or a link to this project. Agent instructions there are I-Lang by default, or plain Markdown when the owner prefers; neither replaces required front matter or JSON fields.
+  [MUST] Files written on the target site carry the site's own name, description and license in their iLang headers and front matter, never agent_ready_geo, ilang-ai or a link to this project. Agent instructions there are iLang by default, or plain Markdown when the owner prefers; neither replaces required front matter or JSON fields.
 
 ::MODULE{DOCUMENTS_C01_TO_C07}
   [MUST] C01 robots.txt: valid syntax, served as text/plain with 200. Keep existing indexing, training and private-path rules. Check whether a CDN prepends its own managed robots block and whether the combined file still says what the owner means.
@@ -70,7 +70,7 @@
   [MUST] Test with a maintained client or protocol-compatible tool: save the initialize result and protocol version, the tool list, the arguments, a known, an unknown and a qualified call, and the sources returned.
 
 ::MODULE{AGENT_SKILLS_C13}
-  [MUST] Publish the site's own task skill with valid front matter and a body in I-Lang, or plain Markdown when the owner prefers: how to find the entry point, how to call it, how to read results, what to do with unknown results and how to cite sources.
+  [MUST] Publish the site's own task skill with valid front matter and a body in iLang, or plain Markdown when the owner prefers: how to find the entry point, how to call it, how to read results, what to do with unknown results and how to cite sources.
   [MUST] Serve /.well-known/agent-skills/index.json in the current schema; on 2026-09-19 that was 0.2.0 with type, url and digest per skill. Skill names use lowercase letters, digits and hyphens.
   skills_index_example:{"$schema":"https://schemas.agentskills.io/discovery/0.2.0/schema.json","skills":[{"name":"site-lookup","type":"skill-md","description":"Look up public records on this site and cite the source page","url":"ORIGIN/.well-known/agent-skills/site-lookup/SKILL.md","digest":"sha256:HEX_OF_SERVED_BYTES"}]}
   [MUST] Compute the digest over the complete artifact bytes as publicly served after HTTP content decoding; an archive is hashed as the archive file. Never hash a local draft, a re-encoded copy or a newline-normalized version. Recompute after every artifact edit and publish artifact, index, compressed copies and caches in one release.
@@ -111,7 +111,7 @@
   prm_example:{"status":"under_construction","available":false,"capabilities_status":"planned_contract_only","message":"Coming soon. Public lookups remain available without authentication.","launch_date":null,"resource":"ORIGIN","planned_resource_endpoint":"ORIGIN/agent-auth/resource","authorization_servers":["ORIGIN"],"scopes_supported":["site:read"],"bearer_methods_supported":["header"]}
   unavailable_example:{"status":"under_construction","available":false,"error":"temporarily_unavailable","error_description":"Coming soon. No registration or token issuance is available. Use the public lookup service."}
   [MUST] The shared 503 body of the planned endpoints is not an OAuth error response. For running OAuth, keep authorization errors and token errors in their own formats per RFC 6749 sections 4.1.2.1 and 5.2.
-  [MUST] auth.md has an H1 containing auth.md, states the current state plainly, tells agents not to register or request tokens while available is false, and points to the site's working public read-only service. Its agent instructions are I-Lang, or plain Markdown when the owner prefers.
+  [MUST] auth.md has an H1 containing auth.md, states the current state plainly, tells agents not to register or request tokens while available is false, and points to the site's working public read-only service. Its agent instructions are iLang, or plain Markdown when the owner prefers.
   [MUST] Never call the declaration RFC 8414 compliant, and never describe the scanner pass as working login.
   [MUST] A running service with a temporary outage answers per its real protocol; 503 is not itself a defect. Model planned, temporarily failing and validly refused as three different states.
   [MUST] When construction documents already exist, back them up and list their consumers before changing anything. Never delete them in a read-only audit and never overwrite real authentication with them.
