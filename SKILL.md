@@ -5,7 +5,7 @@ license: MIT
 metadata:
   version: "1.0.3"
   updated: "2026-09-23"
-  author: "ilang-ai"
+  author: "iLang Inc."
   repository: "https://github.com/ilang-ai/agent-ready-geo"
 ---
 
